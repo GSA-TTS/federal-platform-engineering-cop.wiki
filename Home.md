@@ -6,9 +6,11 @@ The **Federal Platform Engineering Community (FPEC)** will bring together techno
 
 **The Platform Haiku** captures our community’s mission well:
 
- Here is my code
- Run it (in the cloud) for me
- I do not care how
+Here is my code
+
+Run it (in the cloud) for me
+
+I do not care how
 
 
 The community allows technologists to share how they are making the most of their cloud capabilities, automating developer infrastructure environments, enabling developer self service, and implementing automation that can better secure platforms and their applications without slowing delivery of software or services.  We seek to help bring technologists that are involved with platform engineering, DevOps, and agile methods together to share the following:
