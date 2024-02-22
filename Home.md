@@ -33,7 +33,7 @@ The Federal Platform Engineering Community will bring together technologists tha
 ## Upcoming Events
 
 
-*  
+*  [February 2024: Community Kickoff Event](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/February-2024:-Community-Kickoff)
 
 
 ## Past Events
@@ -43,7 +43,7 @@ The Federal Platform Engineering Community will bring together technologists tha
 
 
 ## Join
-Receive updates and more information on joining the GtCoP by filling out this [interest form](https://touchpoints.app.cloud.gov/touchpoints/119b1515/submit).
+
 
 
 
