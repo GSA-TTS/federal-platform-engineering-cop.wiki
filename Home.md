@@ -7,9 +7,7 @@ The **Federal Platform Engineering Community (FPEC)** will bring together techno
 **The Platform Haiku** captures our community’s mission well:
 
 Here is my code
-
 Run it (in the cloud) for me
-
 I do not care how
 
 
