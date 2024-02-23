@@ -15,4 +15,4 @@ We will be hosting a [Lean Coffee](https://leancoffee.org) format discussion to 
 
 [^1]: Mural is [authorized FISMA Low impact](https://ea.gsa.gov/#!/itstandards/1167) for use at GSA and with our partners.
 
-[^2]: Github claims that footnotes are supported in [all Markdown fields](https://github.blog/changelog/2021-09-30-footnotes-now-supported-in-markdown-fields/) but there's an [open unacknowledge bug report](https://github.com/orgs/community/discussions/56433) that wikis don't suppor them.
+[^2]: Github claims that footnotes are supported in [all Markdown fields](https://github.blog/changelog/2021-09-30-footnotes-now-supported-in-markdown-fields/) but there's an [open unacknowledge bug report](https://github.com/orgs/community/discussions/56433) that wikis don't actually support them.
