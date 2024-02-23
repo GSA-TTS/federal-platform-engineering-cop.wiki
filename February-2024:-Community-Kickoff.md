@@ -17,4 +17,5 @@ Join on your computer, mobile app or room device: [Zoom Link](https://www.zoomgo
 
 [Federal Platform Engineering Community Homepage](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki)
 
-[^1]: Mural is [authorized FISMA Low impact](https://ea.gsa.gov/#!/itstandards/1167)for use at GSA and with our partner
+[^1]: Mural is [authorized FISMA Low impact](https://ea.gsa.gov/#!/itstandards/1167) for use at GSA and with our partner
+[^2]: Github claims that footnotes are supported in [all Markdown fields](https://github.blog/changelog/2021-09-30-footnotes-now-supported-in-markdown-fields/) but there's an [open unacknowledge bug report](https://github.com/orgs/community/discussions/56433) that wikis don't suppor them.
