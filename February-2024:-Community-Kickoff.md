@@ -12,11 +12,10 @@ We will be hosting a [Lean Coffee](https://leancoffee.org) format discussion to 
   * Community leads
   * Participants adding intro to chat
 * Align on community vision (10m) 
-- Government leads share their hopes / vision
-- Feedback / questions / discussion from participants
+  * Government leads share their hopes / vision
+  * Feedback / questions / discussion from participants
 * Lean Coffee (15m)
-- Peter Burkholder introduces Lean Coffee (2 or 3 topics)
-
+  * Peter Burkholder introduces Lean Coffee (2 or 3 topics)
 
 
 **Facilitators:** Peter, Chris, Derek, and Brian 
