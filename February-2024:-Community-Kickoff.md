@@ -7,6 +7,11 @@ Video: to be shared after the event
 
 We will be hosting a [Lean Coffee](https://leancoffee.org) format discussion to help kick off our new community.  We will use this [Mural](https://app.mural.co/t/gsa6/m/gsa6/1708626366560/8b5a89e9f91b37353bad5f3b8728dd92a30db6d1?sender=uc6ae5fb6ea7192e9fdab9471)[^1] to facilitate the lean coffee.  
 
+**Agenda:**
+* Brief introduction by government co-leads
+* Align on community vision
+* Lean Coffee
+
 
 **Facilitators:** Peter, Chris, Derek, and Brian 
 
