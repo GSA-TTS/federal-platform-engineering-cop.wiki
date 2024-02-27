@@ -9,13 +9,13 @@ We will be hosting a [Lean Coffee](https://leancoffee.org) format discussion to 
 
 **Agenda:**
 * Intros - Welcome (Brian Fox)  (5 minutes)
-** Community leads
-** Participants adding intro to chat
+- Community leads
+- Participants adding intro to chat
 * Align on community vision (10m) 
-** Government leads share their hopes / vision
-** Feedback / questions / discussion from participants
+- Government leads share their hopes / vision
+- Feedback / questions / discussion from participants
 * Lean Coffee (15m)
-** Peter Burkholder introduces Lean Coffee (2 or 3 topics)
+- Peter Burkholder introduces Lean Coffee (2 or 3 topics)
 
 
 
