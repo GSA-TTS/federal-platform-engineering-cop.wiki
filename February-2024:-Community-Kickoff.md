@@ -2,7 +2,7 @@
 
 Join on your computer, mobile app or room device: [Zoom Link](https://www.zoomgov.com/j/1615329289?pwd=TXZsTi9FZjkrOVZLb25zWEExQndDZz09)
 
-Video: to be shared after the event
+[https://omnifed.sharepoint.com/sites/jcdc/Shared%20Documents/Forms/AllItems.aspx](Video: to be shared after the event)
 
 
 We will be hosting a [Lean Coffee](https://leancoffee.org) format discussion to help kick off our new community.  We will use this [Mural](https://app.mural.co/t/fastfoxportfolio8654/m/fastfoxportfolio8654/1709130261002/cc166ede2e94c39a8ca326ac9660e48e71cea44b?sender=uc6ae5fb6ea7192e9fdab9471)[^1] to facilitate the lean coffee.  
