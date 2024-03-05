@@ -33,13 +33,13 @@ The Federal Platform Engineering Community will bring together technologists tha
 ## Upcoming Events
 
 
-*  [February 2024: Community Kickoff Event](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/February-2024:-Community-Kickoff)
+*  More to follow on our next session on the 27th of March
 
 
 ## Past Events
 
 
-* 
+* [February 2024: Community Kickoff Event](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/February-2024:-Community-Kickoff)
 
 
 ## Join
