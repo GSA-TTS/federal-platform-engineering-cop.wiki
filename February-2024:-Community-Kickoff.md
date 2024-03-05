@@ -26,3 +26,34 @@ We will be hosting a [Lean Coffee](https://leancoffee.org) format discussion to 
 [^1]: Mural is [authorized FISMA Low impact](https://ea.gsa.gov/#!/itstandards/1167) for use at GSA and with our partners[^2].
 
 [^2]: Github claims that footnotes are supported in [all Markdown fields](https://github.blog/changelog/2021-09-30-footnotes-now-supported-in-markdown-fields/) but there's an [open unacknowledged bug report](https://github.com/orgs/community/discussions/56433) that wikis don't actually support them.
+
+## Post-meeting recap
+
+Leads: Chris Lauer, Derek Masaki, Brian Fox
+
+Attendee count: TBD
+
+Potential future topics from Mural:
+
+* Chaos engineering in support of COVID test website (could be a joint presentation w/ cloud.gov and others)
+* Does continuous ATO exist in the broader government? How is it being implemented?
+* The role of Platforms in reducing cognitive load for Zero Trust Architecture
+* Successful patterns for transitioning from traditional Ops, Dev silos to DevOps organizations that use platforms
+* Selling Platforms to Leadership
+* How to persuade management of the value of product thinking, customer centricity for internal customers
+* Are we seeing IT Ops taking on more of a role? (Taking on the appropriate load in DevOps)
+* Buy vs Build a Platform
+* Possible Presenter: Matt Skelton & Manuel Pais on Team Topologies, with a focus on the Platform Team
+* How do you VOLTRON your existing silo'd platform efforts?
+* Ideal team composition for platform teams
+* Developer Tools
+* Supporting OMB M-23-22: https://www.whitehouse.gov/omb/management/ofcio/delivering-a-digital-first-public-experience
+* Security vs Compliance
+* DevOps required skills
+* Lessons Learned Discussion
+* Migration as a Service / Refactoring to get to cloud - pricing and offerings
+* GenAI middleware - chargeback, governance, availability
+
+Suggestions for future meetings:
+
+* Voting in Mural worked inconsistently. Needs more testing.
