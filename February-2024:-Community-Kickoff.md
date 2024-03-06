@@ -31,7 +31,7 @@ We will be hosting a [Lean Coffee](https://leancoffee.org) format discussion to 
 
 Leads: Chris Lauer, Derek Masaki, Brian Fox
 
-Attendee count: TBD
+Attendee count: ~15
 
 Potential future topics from Mural:
 
