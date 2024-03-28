@@ -25,26 +25,19 @@ The community allows technologists to share how they are making the most of thei
 The Federal Platform Engineering Community will bring together technologists that are building and operating platforms that are better enabling software and systems, ultimately to help make developers more productive, their applications more rapidly able to be delivered and positively impacting end users.    
 
 
-
-
-
-
-
 ## Upcoming Events
 
 
-*  More to follow on our next session on the 27th of March
+*  More to follow on our next session on the 24th of April
 
 
 ## Past Events
 
-
+* [March 2024: Lean Coffee](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/March-2024:-Lean-Coffee)
 * [February 2024: Community Kickoff Event](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/February-2024:-Community-Kickoff)
 
 
 ## Join
-
-
 
 
 
