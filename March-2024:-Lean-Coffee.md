@@ -2,7 +2,7 @@
 
 Join on your computer, mobile app or room device: [Zoom Link](https://www.zoomgov.com/j/1615329289?pwd=TXZsTi9FZjkrOVZLb25zWEExQndDZz09)
 
-**[Link To Video Recording]()**
+**[Link To Video Recording](https://omnifed.sharepoint.com/:v:/s/fpc/ESq6hhEohgVKh6GtGdYxoRMBnAB_qlmZcoz2yAS_MJhwMQ?e=YkBJMs)**
 
 
 We hosted a [Lean Coffee](https://leancoffee.org), focusing on the following topics:  
