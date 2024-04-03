@@ -27,8 +27,9 @@ The Federal Platform Engineering Community will bring together technologists tha
 
 ## Upcoming Events
 
-
-*  More to follow on our next session on the 24th of April
+* [April 2024: cATO at VA](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/April-2024:-cATO-at-VA)
+* May 2024
+* June 2024
 
 
 ## Past Events
