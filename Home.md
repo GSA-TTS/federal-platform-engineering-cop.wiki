@@ -40,7 +40,7 @@ The Federal Platform Engineering Community will bring together technologists tha
 
 ## Join
 
-
+Please reach out to Brian Fox to be added to the recurring calendar invite.  You can reach him at: Brian.Fox@OmniFederal.com
 
 ## What We Do
 The Federal Platform Engineering Community meets monthly for 60 minutes. In each meeting, a presenter will have the opportunity to share experiences for 15 minutes, followed by a 15 minute Q&A session. We work towards the following:
