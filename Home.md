@@ -28,7 +28,7 @@ The Federal Platform Engineering Community will bring together technologists tha
 ## Upcoming Events
 
 * [April 2024: cATO at VA](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/April-2024:-cATO-at-VA)
-* May 2024
+* [May 2024: Service Level Agreements (SLA)s supporting DOI Cloud Contracts](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/May-2024:-Service-Level-Agreements-(SLA)s-supporting-DOI-Cloud-Contracts)
 * June 2024
 
 
