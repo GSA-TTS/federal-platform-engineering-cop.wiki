@@ -38,6 +38,14 @@ The Federal Platform Engineering Community will bring together technologists tha
 * [March 2024: Lean Coffee](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/March-2024:-Lean-Coffee)
 * [February 2024: Community Kickoff Event](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/February-2024:-Community-Kickoff)
 
+## Join the Conversation
+We’re using [Discussions](https://github.com/GSA-TTS/federal-platform-engineering-cop/discussions) as a place to connect with other members of our community. We hope that you:
+
+* Ask questions you’re wondering about.
+* Share ideas.
+* Engage with other community members.
+* Welcome others and are open-minded. Remember that this is a community we
+build together 💪.
 
 ## Join
 
