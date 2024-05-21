@@ -47,7 +47,7 @@ We’re using [Discussions](https://github.com/GSA-TTS/federal-platform-engineer
 * Welcome others and are open-minded. Remember that this is a community we
 build together 💪.
 
-## Join
+## Join the Recurring Community Events
 
 Please reach out to Brian Fox to be added to the recurring calendar invite.  You can reach him at: Brian.Fox@OmniFederal.com
 
