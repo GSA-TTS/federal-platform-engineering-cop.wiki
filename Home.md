@@ -29,7 +29,7 @@ The Federal Platform Engineering Community will bring together technologists tha
 
 * [May 2024: Cloud Related Service Level Agreements](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/May-2024:-Cloud-Related-Service-Level-Agreements)
 * June 2024
-* July 2024
+* July 2024: Tentative - automated scan and a11y services at cloud.gov Pages 
 
 
 ## Past Events
