@@ -26,17 +26,17 @@ The Federal Platform Engineering Community will bring together technologists tha
 ## Upcoming Events
 
 * June 2024: no event
-* [July 2024: Chaos Engineering](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/July-2024:-Chaos-Engineering)
+* [2024-07: Chaos Engineering](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2024-07:-Chaos-Engineering)
 * August 2024: no event
 * September 2024: Cloud.gov's implementation of OWASP ZAP and A11y scans
 * October 2024: 
 
 ## Past Events
 
-* [May 2024: Cloud Related Service Level Agreements](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/May-2024:-Cloud-Related-Service-Level-Agreements)
-* [April 2024: cATO at VA](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/April-2024:-cATO-at-VA)
-* [March 2024: Lean Coffee](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/March-2024:-Lean-Coffee)
-* [February 2024: Community Kickoff Event](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/February-2024:-Community-Kickoff)
+* [May 2024: Cloud Related Service Level Agreements](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2024-05:-Cloud-Related-Service-Level-Agreements)
+* [April 2024: cATO at VA](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2024-04:-cATO-at-VA)
+* [March 2024: Lean Coffee](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2024-03:-Lean-Coffee)
+* [February 2024: Community Kickoff Event](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2024-02:-Community-Kickoff)
 
 ## Join the Conversation
 We’re using [Discussions](https://github.com/GSA-TTS/federal-platform-engineering-cop/discussions) as a place to connect with other members of our community. We hope that you:
