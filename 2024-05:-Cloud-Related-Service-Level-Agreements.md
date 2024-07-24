@@ -6,7 +6,7 @@ Join on your computer, mobile app or room device: [Zoom Link](https://www.zoomgo
 
 * **[Link To Video Recording](https://omnifed.sharepoint.com/:v:/s/fpc/EYyhLE9GTQpCgbB4OP1ey_8B4GnKdb9Zft4VrptWMYhWGA?e=IecI6T)**
 * **[Link to Service Level Agreement Template](https://omnifed.sharepoint.com/:w:/s/fpc/Ed6PHkMuGkBIidURtFU5hQIBDlnawPcFpmUwyG3tGA78mg?e=yan251)**
-* **[Link to presentation](https://omnifed.sharepoint.com/:w:/s/fpc/Ed6PHkMuGkBIidURtFU5hQIBDlnawPcFpmUwyG3tGA78mg?e=yan251)**
+* **[Link to presentation](https://omnifed.sharepoint.com/:b:/s/fpc/EX3uYIBLeaVAnbhbXCPVgrMBTla_9ZPy67nNi_iFN4MxNg?e=OLuQtj)**
 
 This presentation provides a simplified catalog approach to selecting and ensuring **Cloud Related Service Level Agreements**  are adequate. Why does this matter? As agencies and organizations migrate their applications and data to the cloud, some risks increase, especially the loss of transparency to know, see, and manage the hosting environment. Applications can become subjected to new performance issues such as lagging response times or lack of availability, or a myriad of other Service Level issues that crop up when a remote third-party provider is now at the helm. Building contracts (aka Agreements) with providers that optimizes your statement of objective/work requirements is paramount.
 
