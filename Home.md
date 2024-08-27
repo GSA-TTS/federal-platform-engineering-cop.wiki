@@ -25,12 +25,13 @@ The Federal Platform Engineering Community will bring together technologists tha
 
 ## Upcoming Events
 
-* August 2024: no event
-* September 2024: Cloud.gov's implementation of OWASP ZAP and A11y scans
-* October 2024: 
+* September 2024:
+* October 2024:  Cloud.gov's implementation of OWASP ZAP and A11y scans
+* November 2024: 
 
 ## Past Events
 
+* August 2024: no event
 * [July 2024: Chaos Engineering](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2024-07:-Chaos-Engineering)
 * June 2024: no event
 * [May 2024: Cloud Related Service Level Agreements](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2024-05:-Cloud-Related-Service-Level-Agreements)
