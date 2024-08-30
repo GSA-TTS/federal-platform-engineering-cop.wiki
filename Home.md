@@ -25,7 +25,7 @@ The Federal Platform Engineering Community will bring together technologists tha
 
 ## Upcoming Events
 
-* September 2024:
+* [September 2024: NIWC PAC's COSMOS](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2024-09:-COSMOS)
 * October 2024:  Cloud.gov's implementation of OWASP ZAP and A11y scans
 * November 2024: 
 
