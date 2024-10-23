@@ -4,7 +4,7 @@ Join on your computer, mobile app or room device: [Zoom Link](https://www.zoomgo
 
 **Link To Video Recording: to be posted after the event**  
 
-* **Link To Video Recording: to be provided after event**  
+* **[Link To Video Recording](https://omnifed.sharepoint.com/:v:/s/fpc/ES158c7v4GJCioayighnSKwB3-grcZgzTcACY6KwlyCbgA?e=sHCcvX)**  
 * **Link to presentation: to be provided after event**
 
 As SREs, referencing named laws like Brook’s Law, Galls Law, or Jevons Paradox can help strengthen our arguments. But remembering which law applies when is challenging.
