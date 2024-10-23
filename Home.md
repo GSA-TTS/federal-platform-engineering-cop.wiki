@@ -25,13 +25,14 @@ The Federal Platform Engineering Community will bring together technologists tha
 
 ## Upcoming Events
 
-* [October 2024: Mnemonic Rules for Eponymous Principles, or: There’s a Law for That!](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2024-10:-Mnemonic-Rules-for-Eponymous-Principles,-or:-There%E2%80%99s-a-Law-for-That!)
 * November 2024  
 * December 2024
 * January 2025
+* February 2025
 
 ## Past Events
 
+* [October 2024: Mnemonic Rules for Eponymous Principles, or: There’s a Law for That!](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2024-10:-Mnemonic-Rules-for-Eponymous-Principles,-or:-There%E2%80%99s-a-Law-for-That!)
 * [September 2024: NIWC PAC's COSMOS](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2024-09:-COSMOS)
 * August 2024: no event
 * [July 2024: Chaos Engineering](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2024-07:-Chaos-Engineering)
