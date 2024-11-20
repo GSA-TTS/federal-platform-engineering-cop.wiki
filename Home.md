@@ -25,10 +25,11 @@ The Federal Platform Engineering Community will bring together technologists tha
 
 ## Upcoming Events
 
-* November 2024  
-* December 2024
-* January 2025
-* February 2025
+* November 2024: Lean Coffee  
+* December 2024: cancelled for holidays
+* [January 2025: Gantt Charts and Milestones Won't Save Us](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-01:-Gantt-Charts-and-Milestones-Won't-Save-Us)
+* [February 2025: tbd](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-02:-tbd)
+* [March 2025: tbd](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-03:-tbd)
 
 ## Past Events
 
