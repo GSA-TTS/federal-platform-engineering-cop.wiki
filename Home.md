@@ -28,7 +28,8 @@ The Federal Platform Engineering Community will bring together technologists tha
 * [January 2025: Gantt Charts and Milestones Won't Save Us](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-01:-Gantt-Charts-and-Milestones-Won't-Save-Us)
 * [February 2025: NOAA/NWS Modernization](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-02:-tbd)
 * [March 2025: tbd](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-03:-tbd)
-* [April 2025: tbd](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-04:-tbd)
+* [April 2025: Gantt Charts and Milestones Won't Save Us](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-04:-Gantt-Charts-and-Milestones-Won't-Save-Us)
+* May 2025: tbd
 
 ## Past Events
 
