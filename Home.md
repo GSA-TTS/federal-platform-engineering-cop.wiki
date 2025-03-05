@@ -25,14 +25,14 @@ The Federal Platform Engineering Community will bring together technologists tha
 
 ## Upcoming Events
 
-* [January 2025: Gantt Charts and Milestones Won't Save Us](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-01:-Gantt-Charts-and-Milestones-Won't-Save-Us)
-* [February 2025: NOAA/NWS Modernization](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-02:-tbd)
 * [March 2025: AI, Hype, Reality, and Safety](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-03:-AI,-Hype,-Reality,-and-Safety)
 * [April 2025: Gantt Charts and Milestones Won't Save Us](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-04:-Gantt-Charts-and-Milestones-Won't-Save-Us)
 * May 2025: tbd
 
 ## Past Events
 
+* January 2025: cancelled
+* February 2025: cancelled
 * December 2024: cancelled for holidays
 * November 2024: cancelled for holidays
 * [October 2024: Mnemonic Rules for Eponymous Principles, or: There’s a Law for That!](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2024-10:-Mnemonic-Rules-for-Eponymous-Principles,-or:-There%E2%80%99s-a-Law-for-That!)
