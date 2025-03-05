@@ -11,7 +11,7 @@ Join on your computer, mobile app or room device: [Zoom Link](https://www.zoomgo
 
 **Speaker(s):**
 
-**Thomas Galvin** is speaking... 
+**Thomas Galvin** is a Solutions Architect and Principle Software Engineer with more than twenty years experience supporting DoD Missions. His current focus is enabling aggressive automation through DevSecOps platforms and tooling.
 
 Join on your computer, mobile app or room device:
 [Zoom Link](https://www.zoomgov.com/j/1615329289?pwd=TXZsTi9FZjkrOVZLb25zWEExQndDZz09)
