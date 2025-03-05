@@ -5,6 +5,7 @@ Join on your computer, mobile app or room device: [Zoom Link](https://www.zoomgo
 * **Link To Video Recording: to be posted after the event**  
 * **Link to presentation: to be provided after event**
 
+A presentation, a bit of a demo, but mostly a discussion on AI.  Some of the talking points shared to facilitate the conversation will be: 
 1. AI reality versus AI myth: what it can and can't be trusted to do
 2. Some examples of prompt engineering to make AI work more effectively
 3. A discussion on how AI can be run locally to protect data
