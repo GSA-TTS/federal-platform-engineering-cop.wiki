@@ -5,11 +5,13 @@ Join on your computer, mobile app or room device: [Zoom Link](https://www.zoomgo
 * **Link To Video Recording: to be posted after the event**  
 * **Link to presentation: to be provided after event**
 
-Short description
+1. AI reality versus AI myth: what it can and can't be trusted to do
+2. Some examples of prompt engineering to make AI work more effectively
+3. A discussion on how AI can be run locally to protect data
 
 **Speaker(s):**
 
-**Someone** is speaking... 
+**Thomas Galvin** is speaking... 
 
 Join on your computer, mobile app or room device:
 [Zoom Link](https://www.zoomgov.com/j/1615329289?pwd=TXZsTi9FZjkrOVZLb25zWEExQndDZz09)
