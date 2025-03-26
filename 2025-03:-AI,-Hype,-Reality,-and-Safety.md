@@ -2,8 +2,8 @@
 
 Join on your computer, mobile app or room device: [Zoom Link](https://www.zoomgov.com/j/1615329289?pwd=TXZsTi9FZjkrOVZLb25zWEExQndDZz09)
 
-* **Link To Video Recording: to be posted after the event**  
-* **Link to presentation: to be provided after event**
+* **[Link To Video Recording](https://omnifed.sharepoint.com/sites/fpc/Shared%20Documents/Forms/AllItems.aspx)**  
+* **[Link to presentation](https://omnifed.sharepoint.com/:b:/s/fpc/Eead5oFY-c1OlcnufSuPnYkBlv0tdc0TWvrzWSwaH3r77w?e=aomcCN)**
 
 A presentation, a bit of a demo, but mostly a discussion on AI.  Some of the talking points shared to facilitate the conversation will be: 
 1. AI reality versus AI myth: what it can and can't be trusted to do
