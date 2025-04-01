@@ -28,4 +28,4 @@ As a community of practice, we are **not advocating for any one vendor or produc
 
 [JCDC page on FPEC site](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/Joint-Cloud-Delivery-Community)
 
-Federal Platform Engineering Community homepage](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki)
+[Federal Platform Engineering Community homepage](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki)
