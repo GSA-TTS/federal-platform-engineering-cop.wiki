@@ -6,10 +6,10 @@ As a community of practice, we are **not advocating for any one vendor or produc
 
 **Future events**
 
-* [15 April 2025: Wiz](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_April_2025)
-* [6 May 2025: Sonar](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_6_May_2025)
-* [20 May 2025: AWS](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_20_May_2025)
-* [03 June 2025: Chainguard](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_3_June_2025)
+* [15 April 2025: Wiz](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync-April-2025)
+* [6 May 2025: Sonar](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync-6-May-2025)
+* [20 May 2025: AWS](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync-20-May-2025)
+* [03 June 2025: Chainguard](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync-3-June-2025)
 
 **Past events**
 
