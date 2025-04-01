@@ -18,7 +18,7 @@ As a community of practice, we are **not advocating for any one vendor or produc
 * 4 March 2025: Cancelled
 * [18 February 2025: Digital University](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_18_February_2025)
 * [4 February 2025: SecondFront](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_04_February_2025)
-* [January 2025: Microsoft](https://www.milsuite.mil/wiki/JCDC_Tech_Sync:_January_2025)
+* [January 2025: Microsoft](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync:-January-2025)
 * December 2024: Cancelled
 * November 2024: Cancelled
 * [October 2024: SpectroCloud](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync-Oct-2024)
