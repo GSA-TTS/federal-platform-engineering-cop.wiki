@@ -36,7 +36,7 @@ Draw from shared experiences, understand unique restrictions, all to better navi
 * [June 2024: MCBOSS Overview](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_June_2024)
 * [May 2024: DoD CIO's new cATO guide](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_May_2024)
 * [April 2024: USN's RAISE cATO](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_April_2024)
-* [March 2024: Kickoff and Lean Coffee](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_March_2024)
+* [March 2024: Kickoff and Lean Coffee](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/Joint-Cloud-Delivery-Community:-March-2024)
 
 **Tech Syncs**
 
