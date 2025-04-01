@@ -1,3 +1,5 @@
+The JCDC has consolidated with the Federal Platform Engineering Community (FPEC).  This page is to ensure the content will endure despite the consolidation and sunsetting of Milsuite collaboration tools in DoD.  
+
 The **Joint Cloud Delivery Community** will create an ecosystem of technologists in the DoD that are building and operating the DevSecOps backbones needed to deliver apps to the cloud. Ultimately, we strive to help make developers more productive, their applications more rapidly able to be delivered, and positively impacting end users. The community allows technologists to share how they are making the most of their cloud capabilities, automating developer infrastructure environments, enabling developer self service, and implementing automation that can better secure platforms and their applications without slowing delivery of software or services. The Joint Cloud Delivery Community will facilitate spreading lessons learned in building modern platforms, adopting modern technology management and procurement practices, and spreading the courage to change. All with a focus of better supporting platform engineering efforts across the DoD.
 
 **Goals of the Joint Cloud Delivery Community:**
@@ -19,24 +21,22 @@ Draw from shared experiences, understand unique restrictions, all to better navi
 
 **Past Meetings**
 
-
-
-[June 2025:TBD](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_June_2025)
-[May 2025: MCCS Agile ATO (Topic Deep Dive)](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_May_2025)
-[April 2025: TBD](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_April_2025)
-[March 2025: MCCS Cloud Enclave](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_March_2025)
-[February 2025: TBD](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_February_2025)
-[January 2025: MCCS Software Factory](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_January_2025)
-December 2024: Lean Coffee
-[November 2024: Gantt Charts and Milestones Won't Save Us (NIWC Atlantic)](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_November_2024)
-[October 2024: Modernizing Cloud with CX (canceled)](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_October_2024)
-[September 2024: COSMOS: Revolutionizing GovCloud & Cybersecurity](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_September_2024)
-[August 2024: Software factory in a box (USAF Platform One)](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_August_2024)
-[July 2024: US Space Force's Gravity Platform](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_July_2024)
-[June 2024: MCBOSS Overview](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_June_2024)
-[May 2024: DoD CIO's new cATO guide](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_May_2024)
-[April 2024: USN's RAISE cATO](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_April_2024)
-[March 2024: Kickoff and Lean Coffee](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_March_2024)
+* [June 2025:TBD](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_June_2025)
+* [May 2025: MCCS Agile ATO (Topic Deep Dive)](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_May_2025)
+* [April 2025: TBD](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_April_2025)
+* [March 2025: MCCS Cloud Enclave](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_March_2025)
+* [February 2025: TBD](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_February_2025)
+* [January 2025: MCCS Software Factory](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_January_2025)
+* December 2024: Lean Coffee
+* [November 2024: Gantt Charts and Milestones Won't Save Us (NIWC Atlantic)](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_November_2024)
+* [October 2024: Modernizing Cloud with CX (canceled)](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_October_2024)
+* [September 2024: COSMOS: Revolutionizing GovCloud & Cybersecurity](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_September_2024)
+* [August 2024: Software factory in a box (USAF Platform One)](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_August_2024)
+* [July 2024: US Space Force's Gravity Platform](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_July_2024)
+* [June 2024: MCBOSS Overview](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_June_2024)
+* [May 2024: DoD CIO's new cATO guide](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_May_2024)
+* [April 2024: USN's RAISE cATO](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_April_2024)
+* [March 2024: Kickoff and Lean Coffee](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_March_2024)
 
 **Tech Syncs**
 
