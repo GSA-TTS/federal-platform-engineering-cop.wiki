@@ -32,7 +32,7 @@ Draw from shared experiences, understand unique restrictions, all to better navi
 * [October 2024: Modernizing Cloud with CX (canceled)](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_October_2024)
 * [September 2024: COSMOS: Revolutionizing GovCloud & Cybersecurity](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_September_2024)
 * [August 2024: Software factory in a box (USAF Platform One)](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_August_2024)
-* [July 2024: US Space Force's Gravity Platform](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_July_2024)
+* [July 2024: US Space Force's Gravity Platform](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/Joint-Cloud-Delivery-Community:-July-2024)
 * [June 2024: MCBOSS Overview](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/Joint-Cloud-Delivery-Community:-June-2024)
 * [May 2024: DoD CIO's new cATO guide](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/Joint-Cloud-Delivery-Community:-May-2024)
 * [April 2024: USN's RAISE cATO](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/Joint-Cloud-Delivery-Community:-April-2024)
