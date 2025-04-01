@@ -25,5 +25,7 @@ As a community of practice, we are **not advocating for any one vendor or produc
 * [SEP 2024: TBD]
 
 [Joint Cloud Delivery Community Homepage on Milsuite](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community)
+
 [JCDC page on FPEC site](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/Joint-Cloud-Delivery-Community)
+
 Federal Platform Engineering Community homepage](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki)
