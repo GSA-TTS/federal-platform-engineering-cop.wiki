@@ -21,8 +21,7 @@ Draw from shared experiences, understand unique restrictions, all to better navi
 
 **Past Meetings**
 
-* [June 2025:TBD](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_June_2025)
-* [May 2025: MCCS Agile ATO (Topic Deep Dive)](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_May_2025)
+* [May 2025: MCCS Agile ATO (Topic Deep Dive)](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/Joint-Cloud-Delivery-Community:-May-2025)
 * [April 2025: TBD](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_April_2025)
 * [March 2025: MCCS Cloud Enclave](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/Joint-Cloud-Delivery-Community:-March-2025)
 * February 2025: Lean Coffee
