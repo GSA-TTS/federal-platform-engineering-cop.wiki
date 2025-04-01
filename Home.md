@@ -83,6 +83,9 @@ Community co-lead **Peter Burkholder** is the former Compliance & Security lead 
 
 Community facilitator **Brian Fox** is currently the Senior Director of Strategic Partnerships at Omni Federal and supports the Army Enterprise Cloud Management Agency (ECMA). Prior to working as a member of the ECMA team, he was a Strategist at 18F where he facilitated digital modernization at HUD, DOE, DIA, and led the National Security and Intelligence Portfolio at 18F. At USGS he led systems development at their National Geospatial Technical Operations Center (NGTOC) where he oversaw development activity in support of The National Map. Brian has also supported the National Geospatial-Intelligence Agency in a variety of roles, including joint military assignments in the United States and overseas.
 
+## JCDC Content 
+
+With the consolidation of the Joint Cloud Delivery Community (JCDC) into the Federal Platform Engineering Community, folks can discover, review and watch past JCDC content.  
 
 ## Community Conduct
 When participating in this Community, please respect your peers, use plain language, be patient, practice constructive criticism, and stay organized.
