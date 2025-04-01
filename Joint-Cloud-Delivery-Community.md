@@ -28,7 +28,7 @@ Draw from shared experiences, understand unique restrictions, all to better navi
 * [February 2025: TBD](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_February_2025)
 * [January 2025: MCCS Software Factory](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_January_2025)
 * December 2024: Lean Coffee
-* [November 2024: Gantt Charts and Milestones Won't Save Us (NIWC Atlantic)](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community:_November_2024)
+* [November 2024: Gantt Charts and Milestones Won't Save Us (NIWC Atlantic)](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/Joint-Cloud-Delivery-Community:-November-2024)
 * [October 2024: Modernizing Cloud with CX (canceled)](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/Joint-Cloud-Delivery-Community:-October-2024)
 * [September 2024: COSMOS: Revolutionizing GovCloud & Cybersecurity](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/Joint-Cloud-Delivery-Community:-September-2024)
 * [August 2024: Software factory in a box (USAF Platform One)](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/Joint-Cloud-Delivery-Community:-August-2024)
