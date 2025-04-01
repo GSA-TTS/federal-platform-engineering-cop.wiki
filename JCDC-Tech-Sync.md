@@ -24,4 +24,6 @@ As a community of practice, we are **not advocating for any one vendor or produc
 * [October 2024: SpectroCloud](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_Oct_2024)
 * [SEP 2024: TBD]
 
-[Joint Cloud Delivery Community Homepage](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community)
+[Joint Cloud Delivery Community Homepage on Milsuite](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community)
+[JCDC page on FPEC site](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/Joint-Cloud-Delivery-Community)
+Federal Platform Engineering Community homepage](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki)
