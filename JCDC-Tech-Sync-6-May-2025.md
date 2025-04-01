@@ -1,19 +1,20 @@
-May 2025: Sonar
+**May 2025: Sonar**
 
 Tuesday, May 6th, 2025 12:00 PM - 12:30pm ET
 
-Video of Event: Link to follow event
-Slides: Link to follow post event
+* Video of Event: Link to follow event
+* Slides: Link to follow post event
+
 TBD.
 
-Speakers
+**Speakers**
 
-Someone presenting.
+**Someone** presenting.
 
-Join!
+**Join!**
 
 [Join on your computer, mobile app or room device](https://www.zoomgov.com/j/1619686571?pwd=UupkPOfKkBU0dqVUUz6LcHyVZLsOv6.1)
 
-[JCDC Tech Sync Homepage](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community_Tech_Sync)
+[JCDC Tech Sync Homepage](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync)
 
-[Joint Cloud Delivery Community Homepage](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community)
+[Federal Platform Engineering Community Homepage](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki)
