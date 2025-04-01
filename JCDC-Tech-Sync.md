@@ -13,11 +13,11 @@ As a community of practice, we are **not advocating for any one vendor or produc
 
 **Past events**
 
-* [1 April 2025: AlphaBravo](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_4_April_2025)
-* [18 March 2025: Oracle](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_March_2025)
+* [1 April 2025: AlphaBravo](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync-4-April-2025)
+* [18 March 2025: Oracle](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync-March-2025)
 * 4 March 2025: Cancelled
-* [18 February 2025: Digital University](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_18_February_2025)
-* [4 February 2025: SecondFront](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_04_February_2025)
+* [18 February 2025: Digital University](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync-18-February-2025)
+* [4 February 2025: SecondFront](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync-04-February-2025)
 * [January 2025: Microsoft](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync:-January-2025)
 * December 2024: Cancelled
 * November 2024: Cancelled
