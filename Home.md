@@ -85,7 +85,7 @@ Community facilitator **Brian Fox** is currently the Senior Director of Strategi
 
 ## JCDC Content 
 
-With the consolidation of the Joint Cloud Delivery Community (JCDC) into the Federal Platform Engineering Community, folks can discover, review and watch past JCDC content.  
+With the consolidation of the [Joint Cloud Delivery Community (JCDC)](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/Joint-Cloud-Delivery-Community) into the Federal Platform Engineering Community, folks can discover, review and watch past JCDC content.  
 
 ## Community Conduct
 When participating in this Community, please respect your peers, use plain language, be patient, practice constructive criticism, and stay organized.
