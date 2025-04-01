@@ -6,15 +6,15 @@ Tuesday, March 12th, 12:00 PM – 12:30 PM ET
 
 **Agenda:**
 
-Intros - Welcome (Brian Fox) (5 minutes)
-Community leads
-Participants adding intro to chat
-Align on community vision (10m)
-Government co-leads share their hopes / vision
-Feedback / questions / discussion from participants
-Lean Coffee (15m)
-Brian introduces Lean Coffee (2 or 3 topics)
-Facilitators: Guideaux, Laura, Edmond, and Brian
+* Intros - Welcome (Brian Fox) (5 minutes)
+* Community leads
+* Participants adding intro to chat
+* Align on community vision (10m)
+* Government co-leads share their hopes / vision
+* Feedback / questions / discussion from participants
+* Lean Coffee (15m)
+* Brian introduces Lean Coffee (2 or 3 topics)
+* Facilitators: Guideaux, Laura, Edmond, and Brian
 **Speakers**
 
 **James "Guideaux" Crocker** is CTO of the US Air Force Cloud One.
