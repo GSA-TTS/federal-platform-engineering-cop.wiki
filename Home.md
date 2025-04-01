@@ -73,12 +73,9 @@ We aim to help reduce the learning curve associated with individual agencies, bu
 
 Community co-lead **Chris Lauer** is the Chief Architect for NOAA’s National Weather Service. Chris returned to supporting operational applied science from three years at Air Force Kessel Run, where he led teams that operated TAS and Kubernetes backed platforms supporting hundreds of developers applying Agile and DevSecOps. Chris got started in platforms at NOAA’s Space Weather Prediction Center where his team adopted containers, building a Docker-Compose workflow to streamline dev, staging, and FISMA high production deployments supporting space weather scientists and forecasters.
 
-
-Community co-lead **Derek Masaki** is a Director of Cloud Adoption with GSA Technology Transformation Services, Centers of Excellence. Prior to his GSA service, Derek was the Systems Development Chief at the USGS National Geospatial Technical Operation Center (NGTOC) supporting the National Geospatial Program. His development teams were responsible for the tools, services, applications and data behind the US National Hydrography Dataset (NHD), National Elevation Program(3DEP), US Topographic Maps, and the National Map Viewer. 
-
+Community co-lead **Dave Raley** is the CX Digital Director at Marine Corps Community Service (MCCS). Dave has led the MCCS organization in digital transformation and cloud journey. Dave’s focus has been on is removing the cost of delay focused on process improvements which he estimates saves roughly $100K/application/month in costs. He’s focused on two key areas – authorities to operate (ATO) and acquisition speed/agility. MCCS is now taking IT and turning it into a profit center by offering other commands use of the pipeline for a fee.
 
 Community co-lead **Peter Burkholder** is the former Compliance & Security lead for cloud.gov, currently on detail to the TTS DevTools project to build a FISMA Moderate SCM/CICD platform.
-
 
 Community facilitator **Brian Fox** is currently the Senior Director of Strategic Partnerships at Omni Federal and supports the Army Enterprise Cloud Management Agency (ECMA). Prior to working as a member of the ECMA team, he was a Strategist at 18F where he facilitated digital modernization at HUD, DOE, DIA, and led the National Security and Intelligence Portfolio at 18F. At USGS he led systems development at their National Geospatial Technical Operations Center (NGTOC) where he oversaw development activity in support of The National Map. Brian has also supported the National Geospatial-Intelligence Agency in a variety of roles, including joint military assignments in the United States and overseas.
 
