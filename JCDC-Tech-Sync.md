@@ -2,25 +2,26 @@
 
 We will be hosting recurring **Tech Syncs** which will allow technologists in the DoD to learn about IT capabilities available from industry in an open and transparent forum. The community has expressed interest in hearing from vendors about the tools that are available to facilitate agile practices, migration of data and services to the cloud, and the use of DevSecOps methods. We believe that having the demos provided increases transparency, exposing the realm of what is technically possible to DoD programs and their technical leadership and staff.
 
-As a community of practice, we are **not advocating for any one vendor or product**, but rather providing a platform for vendors to openly demo their capabilities, and giving DoD participants an opportunity to keep up to date on tools available from industry. In essence, this recurring event will provide a **continuous "open market research"** capability. Having government staff hear about all of the potential tools and their benefits in the same space ensures they know what’s possible, and it is done in an equitable manner for all involved. The Joint Cloud Delivery Community co-leads will coordinate the events, but are interested in hearing from government technologists on what they would like to see demonstrated! If you are in the federal government and would like to see a particular product demonstrated in the JCDC Tech Sync, please reach out to the co-leads Guideaux, Ed, Laura, or Brian Fox (Brian.Fox@OmniFederal.com) to arrange it. Also, vendors can indicate their interest in demonstrating their products to this federal community of practice by [filling out this form](https://docs.google.com/forms/d/e/1FAIpQLSdh-BM8s5qMWmTIh7LqiuCmTn6ekERRvzLQEhQZbzLn6rKKMQ/viewform?usp=sf_link) or emailing the co-leads. The JCDC co-leads will coordinate with industry vendors to arrange their demonstration.
+As a community of practice, we are **not advocating for any one vendor or product**, but rather providing a platform for vendors to openly demo their capabilities, and giving DoD participants an opportunity to keep up to date on tools available from industry. In essence, this recurring event will provide a **continuous "open market research"** capability. Having government staff hear about all of the potential tools and their benefits in the same space ensures they know what’s possible, and it is done in an equitable manner for all involved. The Joint Cloud Delivery Community co-leads will coordinate the events, but are interested in hearing from government technologists on what they would like to see demonstrated! If you are in the federal government and would like to see a particular product demonstrated in the JCDC Tech Sync, please reach out to the community or Brian Fox (Brian.Fox@OmniFederal.com) to arrange it. Also, vendors can indicate their interest in demonstrating their products to this federal community of practice by [filling out this form](https://docs.google.com/forms/d/e/1FAIpQLSdh-BM8s5qMWmTIh7LqiuCmTn6ekERRvzLQEhQZbzLn6rKKMQ/viewform?usp=sf_link) or emailing the co-leads. The community co-leads will coordinate with industry vendors to arrange their demonstration.
 
-Future events
+**Future events**
 
-4 March 2025: Cancelled
-[18 March 2025: Oracle](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_March_2025)
-[1 April 2025: AlphaBravo](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_4_April_2025)
-[15 April 2025: Wiz](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_April_2025)
-[6 May 2025: Sonar](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_6_May_2025)
-[20 May 2025: AWS](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_20_May_2025)
-[03 June 2025: Chainguard](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_3_June_2025)
-Past events
+* [15 April 2025: Wiz](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_April_2025)
+* [6 May 2025: Sonar](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_6_May_2025)
+* [20 May 2025: AWS](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_20_May_2025)
+* [03 June 2025: Chainguard](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_3_June_2025)
 
-[18 February 2025: Digital University](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_18_February_2025)
-[4 February 2025: SecondFront](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_04_February_2025)
-[January 2025: Microsoft](https://www.milsuite.mil/wiki/JCDC_Tech_Sync:_January_2025)
-December 2024: Cancelled
-November 2024: Cancelled
-[October 2024: SpectroCloud](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_Oct_2024)
-[SEP 2024: TBD]
+**Past events**
+
+* [1 April 2025: AlphaBravo](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_4_April_2025)
+* [18 March 2025: Oracle](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_March_2025)
+* 4 March 2025: Cancelled
+* [18 February 2025: Digital University](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_18_February_2025)
+* [4 February 2025: SecondFront](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_04_February_2025)
+* [January 2025: Microsoft](https://www.milsuite.mil/wiki/JCDC_Tech_Sync:_January_2025)
+* December 2024: Cancelled
+* November 2024: Cancelled
+* [October 2024: SpectroCloud](https://www.milsuite.mil/wiki/JCDC_Tech_Sync_Oct_2024)
+* [SEP 2024: TBD]
 
 [Joint Cloud Delivery Community Homepage](https://www.milsuite.mil/wiki/Joint_Cloud_Delivery_Community)
