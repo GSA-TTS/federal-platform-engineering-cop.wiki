@@ -58,7 +58,7 @@ build together 💪.
 
 Please reach out to Brian Fox to be added to the recurring calendar invite.  You can reach him at: Brian.Fox@OmniFederal.com
 
-##Tech Syncs
+## Tech Syncs
 
 We are also hosting recurring [JCDC Tech Syncs](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync) to provide an open market research venue for government technologists and leaders to learn about the digital tools available from industry. Get engaged to learn more about vendor offerings and how they may help your program more rapidly modernize your digital capabilities.
 
