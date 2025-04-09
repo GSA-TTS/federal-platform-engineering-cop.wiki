@@ -1,10 +1,8 @@
 **March 2025: MCCS Cloud Enclave**
 
-Tuesday, March 11th, 12:00 PM – 12:30 PM ET
+Tuesday, April 8th, 12:00 PM – 12:30 PM ET
 
-* Video of Event on MilTube: posted after event
-* Full resolution video on Sharepoint: posted after event
-* Slides available on Sharepoint: posted after event
+* [Full resolution video on Sharepoint](https://omnifed.sharepoint.com/:v:/s/jcdc/EXbdxmHZCNtDs2k9vV6hBkMBgon4hc7_y5tUWSytZU3dVA?e=c4mTxL)
 
 The MCCS GovCloud Enclave (MCE) accelerates the delivery of applications and services by adopting DevSecOps, cloud and container technologies, big data analytics, automation, orchestration, and leading network security approaches such as Zero Trust Architectures (ZTA). MCE is the Central Landing Zone for MCCS IT modernization effort with cloud-native operations and governance, enabling the modernization of MCCS SDLC, and supporting legacy workloads.
 
