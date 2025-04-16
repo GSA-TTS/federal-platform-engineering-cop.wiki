@@ -1,4 +1,4 @@
-**Wednesday, April 23rd 2025 11:00 AM - 11:50 AM ET**
+**Wednesday, May 21st 2025 11:00 AM - 11:50 AM ET**
 
 Join on your computer, mobile app or room device: [Zoom Link](https://www.zoomgov.com/j/1615329289?pwd=TXZsTi9FZjkrOVZLb25zWEExQndDZz09)
 
