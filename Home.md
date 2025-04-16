@@ -28,7 +28,7 @@ The Federal Platform Engineering Community will bring together technologists tha
 
 * April 2025: cancelled
 * [May 2025: Gantt Charts](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-05:-Gantt-Charts-and-Milestones-Won't-Save-Us)
-* June 2025: MCCS Agile ATO (Topic Deep Dive)
+* [June 2025: MCCS Agile ATO (Topic Deep Dive)](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-06:-MCCS-Agile-ATO)
 * July: NOAA NWS update
 * August: 
 
