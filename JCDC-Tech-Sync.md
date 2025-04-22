@@ -6,13 +6,14 @@ As a community of practice, we are **not advocating for any one vendor or produc
 
 **Future events**
 
-* [15 April 2025: Wiz](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync-April-2025)
+
 * [6 May 2025: Sonar](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync-6-May-2025)
 * [20 May 2025: AWS](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync-20-May-2025)
 * [03 June 2025: Chainguard](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync-3-June-2025)
 
 **Past events**
 
+* [15 April 2025: Wiz](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync-April-2025)
 * [1 April 2025: AlphaBravo](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync-4-April-2025)
 * [18 March 2025: Oracle](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/JCDC-Tech-Sync-March-2025)
 * 4 March 2025: Cancelled
