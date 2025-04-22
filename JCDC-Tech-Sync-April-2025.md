@@ -2,8 +2,7 @@
 
 Tuesday, April 15th, 2025 12:00 PM - 12:30pm ET
 
-* Video of Event: Link to follow event
-* Slides: Link to follow post event
+* [Video of Event](https://omnifed.sharepoint.com/:v:/s/jcdc/EboQqcfV20RLikWHBu0xm18B3QRBOyhxmP_aI-PB5_ZnCg?e=k3iPGU)
 
 Attendees will learn how Wiz secures cloud, hybrid, and on-prem environments with its Cloud Native Application Protection Platform (CNAPP).
 
