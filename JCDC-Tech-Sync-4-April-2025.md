@@ -3,7 +3,6 @@
 Tuesday, April 4th, 2025 12:00 PM - 12:30pm ET
 
 * [Video of Event](https://omnifed.sharepoint.com/:v:/s/jcdc/EeBKNG0qLSBPjAHDrQpQoBsBCjp2xIy6pwxlKqdpwm7YEQ?e=hcE4Gg)
-* Slides: Link to follow post event
 
 Clusters Designed for Secure, Scalable, and Compliant Deployments in the Most Demanding Environments.
 
