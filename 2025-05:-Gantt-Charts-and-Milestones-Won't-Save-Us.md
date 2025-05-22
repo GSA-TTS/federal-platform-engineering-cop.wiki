@@ -2,7 +2,7 @@
 
 Join on your computer, mobile app or room device: [Zoom Link](https://www.zoomgov.com/j/1615329289?pwd=TXZsTi9FZjkrOVZLb25zWEExQndDZz09)
 
-* **Link To Video Recording: to be posted after the event**  
+* **[Link To Video Recording](https://drive.google.com/file/d/1InIaFjzgZYjI4b_WzjNWSeG7uW-Eq5T9/view?usp=drive_link)**  
 * **Link to presentation: to be provided after event**
 
 Traces the historic challenges encountered in timely delivery of IT Solutions tailored to what warfighters actually need and how the DoD needs to refocus on a wholistic, product-centric approach to delivering value. 
