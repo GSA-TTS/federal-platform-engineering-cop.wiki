@@ -26,14 +26,15 @@ The Federal Platform Engineering Community will bring together technologists tha
 ## Upcoming Events
 
 
-* April 2025: cancelled
-* [May 2025: Gantt Charts](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-05:-Gantt-Charts-and-Milestones-Won't-Save-Us)
+
 * [June 2025: MCCS Agile ATO (Topic Deep Dive)](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-06:-MCCS-Agile-ATO)
-* July: NOAA NWS update
-* August: 
+* July: AI FUNHOUSE at State Department
+* August: NOAA NWS update
 
 ## Past Events
 
+* [May 2025: Gantt Charts](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-05:-Gantt-Charts-and-Milestones-Won't-Save-Us)
+* April 2025: cancelled
 * [March 2025: AI, Hype, Reality, and Safety](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-03:-AI,-Hype,-Reality,-and-Safety)
 * February 2025: cancelled
 * January 2025: cancelled
