@@ -2,7 +2,7 @@
 
 Join on your computer, mobile app or room device: [Zoom Link](https://www.zoomgov.com/j/1615329289?pwd=TXZsTi9FZjkrOVZLb25zWEExQndDZz09)
 
-* **Link To Video Recording: to be posted after the event**  
+* [**Link To Video Recording**](https://youtu.be/whLkLYqv0z4)  
 * **Link to presentation: to be provided after event**
 
 MCE control implementation and assessment focuses on the value delivery stream as a holistic process to optimize predictability, reduce waste and limit variability. MCCS deploys mission capabilities at the speed of relevance, control implementation and assessment operate at scale and under 30 days, cybersecurity is provided ‘as a service’ to mission owners and cyber defenses stay to the left of threat.
