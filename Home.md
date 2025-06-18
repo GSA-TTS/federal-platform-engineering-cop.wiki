@@ -28,8 +28,8 @@ The Federal Platform Engineering Community will bring together technologists tha
 
 
 * [June 2025: MCCS Agile ATO (Topic Deep Dive)](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-06:-MCCS-Agile-ATO)
-* July: AI FUNHOUSE at State Department
-* August: NOAA NWS update
+* July 2025: AI FUNHOUSE at State Department
+* August 2025: NOAA NWS update
 
 ## Past Events
 
