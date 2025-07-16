@@ -2,7 +2,7 @@
 
 Join on your computer, mobile app or room device: [Zoom Link](https://www.zoomgov.com/j/1615329289?pwd=TXZsTi9FZjkrOVZLb25zWEExQndDZz09)
 
-* **Link To Video Recording: to be provided after event** 
+* [**Link To Video Recording**](https://youtu.be/-xsLk2HDhjM) 
 * [**Link to presentation**](https://drive.google.com/file/d/1YJ-votiPaClEyT0OCzB9PnMTjQ4G3oSH/view?usp=drive_link)
 
 State Department recently launched a secure citizen data science and AI environment, with some surprising wins on cost efficiency and security. Very relevant to anyone struggling with approvals for open source data science tools.
