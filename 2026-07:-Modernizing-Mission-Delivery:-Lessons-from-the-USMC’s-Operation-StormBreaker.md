@@ -12,7 +12,6 @@ Join the Marine Corps Community Services (MCCS) digital modernization team for a
 **Dave Raley** serves as the Service Owner for Operation StormBreaker within Headquarters Marine Corps, Business & Support Services. In this role, Dave leads enterprise efforts to modernize digital capabilities across the Marine Corps, including platform services, application migration, cloud readiness, and operational enablement. His portfolio covers onboarding best practices, modernization workflows, and coordinating technical evaluation and assessment processes used across USMC programs. Dave regularly collaborates with mission partners to accelerate secure adoption of modern engineering practices and improve digital service delivery across the enterprise.
 
 Join on your computer, mobile app or room device:
-[Zoom Link](new link)
-
+[Zoom Link](https://tennessee.zoom.us/j/82795109355)
 
 [Federal Platform Engineering Community Homepage](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki)
