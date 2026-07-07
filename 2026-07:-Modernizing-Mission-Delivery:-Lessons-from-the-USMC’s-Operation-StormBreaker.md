@@ -1,6 +1,6 @@
 **Tuesday, July 7th 2025 12:00 PM - 12:50 PM ET**
 
-Join on your computer, mobile app or room device: [Zoom Link](new link)
+Join on your computer, mobile app or room device: [Zoom Link](https://tennessee.zoom.us/j/82795109355)
 
 * **Link To Video Recording**: shared after event
 
