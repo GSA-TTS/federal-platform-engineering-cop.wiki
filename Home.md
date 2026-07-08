@@ -25,11 +25,12 @@ The Federal Platform Engineering Community will bring together technologists tha
 
 ## Upcoming Events
 
-* August 2026: tbd
-* [July 2026: Modernizing Mission Delivery: Lessons from the USMC’s Operation StormBreaker](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2026-07:-Modernizing-Mission-Delivery:-Lessons-from-the-USMC%E2%80%99s-Operation-StormBreaker) 
+* September 2026: State Department
+* August 2026: Cloud.gov Workshop: Compliant Software Delivery in the AI Agent era](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2026-08:-Cloud.gov-Workshop:-Compliant-Software-Delivery-in-the-AI-Agent-era)
 
 ## Past Events
 
+* [July 2026: Modernizing Mission Delivery: Lessons from the USMC’s Operation StormBreaker](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2026-07:-Modernizing-Mission-Delivery:-Lessons-from-the-USMC%E2%80%99s-Operation-StormBreaker) 
 * [July 2025: AI FUNHOUSE at State Department](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-07:-Data-and-AI-FUNHOUSE-for-cybersecure-citizen-data-science)
 * [June 2025: MCCS Agile ATO (Topic Deep Dive)](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-06:-MCCS-Agile-ATO)
 * [May 2025: Gantt Charts](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-05:-Gantt-Charts-and-Milestones-Won't-Save-Us)
