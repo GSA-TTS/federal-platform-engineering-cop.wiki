@@ -26,7 +26,7 @@ The Federal Platform Engineering Community will bring together technologists tha
 ## Upcoming Events
 
 * September 2026: State Department
-* August 2026: Cloud.gov Workshop: Compliant Software Delivery in the AI Agent era](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2026-08:-Cloud.gov-Workshop:-Compliant-Software-Delivery-in-the-AI-Agent-era)
+* [August 2026: Cloud.gov Workshop: Compliant Software Delivery in the AI Agent era](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2026-08:-Cloud.gov-Workshop:-Compliant-Software-Delivery-in-the-AI-Agent-era)
 
 ## Past Events
 
