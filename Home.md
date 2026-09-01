@@ -25,11 +25,15 @@ The Federal Platform Engineering Community will bring together technologists tha
 
 ## Upcoming Events
 
-* [September 2026: State Department](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2026-09:-Data-and-AI-for-All-with-State%E2%80%99s-Funhouse-and-Proving-Ground)
-* [August 2026: Cloud.gov Workshop: Compliant Software Delivery in the AI Agent era](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2026-08:-Cloud.gov-Workshop:-Compliant-Software-Delivery-in-the-AI-Agent-era)
+* October 2026: TBD
+* November 2026: TBD
+* December 2026: TBD
 
 ## Past Events
 
+
+* [September 2026: State Department](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2026-09:-Data-and-AI-for-All-with-State%E2%80%99s-Funhouse-and-Proving-Ground)
+* [August 2026: Cloud.gov Workshop: Compliant Software Delivery in the AI Agent era](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2026-08:-Cloud.gov-Workshop:-Compliant-Software-Delivery-in-the-AI-Agent-era)
 * [July 2026: Modernizing Mission Delivery: Lessons from the USMC’s Operation StormBreaker](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2026-07:-Modernizing-Mission-Delivery:-Lessons-from-the-USMC%E2%80%99s-Operation-StormBreaker) 
 * [July 2025: AI FUNHOUSE at State Department](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-07:-Data-and-AI-FUNHOUSE-for-cybersecure-citizen-data-science)
 * [June 2025: MCCS Agile ATO (Topic Deep Dive)](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2025-06:-MCCS-Agile-ATO)
