@@ -25,12 +25,11 @@ The Federal Platform Engineering Community will bring together technologists tha
 
 ## Upcoming Events
 
-* October 2026: TBD
+* [October 2026: agentic‐coding in GSA TTS Engineering](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2026-10:-agentic%E2%80%90coding-in-GSA-TTS-Engineering)
 * November 2026: TBD
 * December 2026: TBD
 
 ## Past Events
-
 
 * [September 2026: State Department](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2026-09:-Data-and-AI-for-All-with-State%E2%80%99s-Funhouse-and-Proving-Ground)
 * [August 2026: Cloud.gov Workshop: Compliant Software Delivery in the AI Agent era](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2026-08:-Cloud.gov-Workshop:-Compliant-Software-Delivery-in-the-AI-Agent-era)
