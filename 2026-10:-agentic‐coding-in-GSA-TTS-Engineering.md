@@ -2,7 +2,7 @@
 
 Join on your computer, mobile app or room device: [Zoom Link](https://tennessee.zoom.us/j/82795109355)
 
-* **Link To Video Recording**: available after the event
+* [**Link To Video Recording**](https://www.youtube.com/watch?v=04Vlz66AinA)
 
 We’ll discuss what's going on with **agentic-coding in GSA's TTS Engineering** -- what happens when we give AI agents the ability to actually write code, run code, use APIs, install software, and operate across a development environment.
 
