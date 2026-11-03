@@ -26,7 +26,7 @@ The Federal Platform Engineering Community will bring together technologists tha
 ## Upcoming Events
 
 * [October 2026: agentic‐coding in GSA TTS Engineering](https://github.com/GSA-TTS/federal-platform-engineering-cop/wiki/2026-10:-agentic%E2%80%90coding-in-GSA-TTS-Engineering)
-* November 2026: TBD
+* November 2026: Lean Coffee (continuing the agentic AI discussion)
 * December 2026: TBD
 
 ## Past Events
